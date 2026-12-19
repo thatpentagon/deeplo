@@ -1,3 +1,4 @@
 build
 .venv
 build_nuitka
+__pycache__
