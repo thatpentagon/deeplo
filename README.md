@@ -20,7 +20,7 @@ This was created for the purpose of easy and **simple** photo conversion; here a
 | ICO | ✅ |
 | TIFF | ✅ |
 | RAW | ❌ |
-# Usage
+# Installation
 ### Binary 
 1. Download binary from github
 2. copy to /usr/bin or anywhere
@@ -43,7 +43,7 @@ uv pip install -r requirements.txt
 chmod 755 bin_maker.sh
 ./bin_maker.sh
 ```
-
+Usage is in docs/CHEATSHEET.md
 
 ## Short Notes
 - Resizing sampler is **LANCZOS** (planned to support others)
