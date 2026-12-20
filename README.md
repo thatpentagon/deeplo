@@ -14,12 +14,13 @@ This was created for the purpose of easy and **simple** photo conversion; here a
 | Format    | Support |
 | -------- | ------- |
 | PNG  |   ✅  |
-| JPG, JPEG |  ⚠️    |
+| JPG, JPEG |  ✅    |
 | BMP   | ✅   |
 | WEBP | ✅ |
 | ICO | ✅ |
 | TIFF | ✅ |
-| RAW | ❌ |
+| RAW | ⚠️ |
+> The RAW format worked (even in Adobe software), but the issue is that the photo ends up becoming brighter—that’s why.
 # Installation
 ### Binary 
 1. Download binary from github
