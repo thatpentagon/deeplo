@@ -1,5 +1,6 @@
 #!/bin/sh
-
+mkdir build
+mkdir build_nuitka
 .venv/bin/python -m nuitka \
                 --standalone \
                 --follow-imports \
@@ -10,4 +11,5 @@
                 --include-package=vtracer \
                 --include-package-data=vtracer \
                 --output-dir=build_nuitka \
+                --jobs=4 \
                 dpl.py
